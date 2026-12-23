@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 23 December 2026: one point removed from our D4-symmetric 56-point layout, then an annealed relocate/flip search with trust-region sequential linear programming without symmetry",
+ "ref": "Automated search run, 23 December 2026: one point removed from our own 56-point layout, then an annealed relocate/flip search with trust-region sequential linear programming without symmetry",
  "credit": "Syed Faizyab Mujtaba, December 2026",
- "note": "Obtained from our own 56-point layout with 4-fold dihedral symmetry by removing one point and re-optimising without symmetry, with a program written with Claude Opus 5.6. 102 triangles attain the minimum. The minimum over all triples was checked in exact rational arithmetic; coordinates refined to 30 decimals."
+ "note": "Obtained from our own 56-point layout with 4-fold dihedral symmetry by removing one point and re-optimising without symmetry, with a program written with Claude Opus 5.6; improves our earlier 55-point entry. The minimum over all triples was checked in exact rational arithmetic; coordinates refined to 30 decimals."
 }
