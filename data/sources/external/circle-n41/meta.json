@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@03545ab84b, circle n=40 (Nathan Sudermann-Merx, Junsik Back).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search selected points for removal based on area deficits and rebuilt the configuration to reach 41 points by screening sample sites and optimizing after each insertion (inspired by Sudermann-Merx and Stead, arXiv 2611.38364, Section 5.1). Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
+ "ref": "Automated search run, 23 December 2026: one point added to the published 40-point circle layout by Nathan Sudermann-Merx (December 2026), then annealed relocate/flip search with trust-region sequential linear programming",
+ "credit": "Syed Faizyab Mujtaba, December 2026",
+ "note": "Obtained from the published 40-point layout by Nathan Sudermann-Merx by adding one point and re-optimising. The minimum over all triples was checked in exact rational arithmetic; coordinates truncated toward zero to 32 decimals."
 }
