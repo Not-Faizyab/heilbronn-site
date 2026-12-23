@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero (20 decimals) and checked exactly inside the disk. Refined by Junsik Back, December 2026: one-point relocation search (multi-face random probing) followed by circle trust-region SLP polish; relative gain 2.965e-11; coordinates truncated toward zero to 30 decimals."
+ "ref": "Automated search run, 23 December 2026: one point removed from our own 54-point layout, then an annealed relocate/flip search with trust-region sequential linear programming without symmetry",
+ "credit": "Syed Faizyab Mujtaba, December 2026",
+ "note": "Obtained from our own 54-point layout by removing one point and re-optimising without symmetry, with a program written with Claude Opus 5.6. The minimum over all triples was checked in exact rational arithmetic; coordinates refined to 30 decimals."
 }
